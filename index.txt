@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flamengo - O Maior do Brasil</title>
+    <style>
+        /* Estilos básicos para a página */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff;
+            color: #222;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+            text-align: center;
+        }
+
+        h1 {
+            color: #e60012; /* Vermelho do Flamengo */
+            font-size: 36px;
+        }
+
+        h2 {
+            color: #222;
+            font-size: 24px;
+            margin-top: 20px;
+        }
+
+        .flamengo-img {
+            max-width: 80%;
+            height: auto;
+            margin-top: 20px;
+            border: 5px solid #e60012;
+            border-radius: 10px;
+        }
+
+        .info {
+            margin-top: 20px;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        .btn-alert {
+            background-color: #e60012;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+
+        .btn-alert:hover {
+            background-color: #d50010;
+        }
+
+        footer {
+            margin-top: 40px;
+            font-size: 14px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+    <h1>Flamengo - O Maior do Brasil</h1>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Flamengo_logo.svg/500px-Flamengo_logo.svg.png" alt="Flamengo" class="flamengo-img">
+    <h2>Informações sobre o Flamengo</h2>
+    <div class="info">
+        <p>O Flamengo, oficialmente conhecido como Clube de Regatas do Flamengo, é um dos clubes de futebol mais populares e vitoriosos do Brasil e do mundo.</p>
+        <p>Fundado em 1895, o clube tem uma vasta história, com títulos nacionais e internacionais, incluindo a Copa Libertadores da América, Campeonato Brasileiro e a Copa do Mundo de Clubes da FIFA.</p>
+        <p>É conhecido por sua grande torcida e pela rivalidade histórica com o Fluminense, Vasco da Gama e Botafogo.</p>
+    </div>
+    <button class="btn-alert" onclick="mostrarMensagem()">Saiba mais sobre o Flamengo</button>
+
+    <footer>
+        <p>&copy; 2026 - Flamengo Fan Page. Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        // Função JavaScript para exibir uma mensagem
+        function mostrarMensagem() {
+            alert("O Flamengo é um clube apaixonante, com uma história repleta de conquistas e uma torcida que é o verdadeiro 12º jogador.");
+        }
+    </script>
+</body>
+</html>
